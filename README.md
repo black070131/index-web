@@ -44,7 +44,7 @@ language: pt-BR
 type: public
 encoding: UTF-8
 links:
-  - https://magnetbr.flixbr.online/
+  - https://magnetbr.indebr.online/
 
 caps:
   categories:
