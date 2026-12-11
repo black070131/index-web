@@ -7,7 +7,7 @@ O MagnetBR é uma plataforma que centraliza diversos indexadores de filmes e sé
 🇧🇷 Foco em conteúdos brasileiros
 📂 Organização
 
-📌 link serve https://magnetbr.flixbr.online 
+📌 link serve https://magnetbr.indebr.online 
 
 # 📦 MagnetBR – Indexador Prowlarr
 
